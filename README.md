@@ -79,3 +79,4 @@ trigger input can only be verified on the headset.
   `SceneGenerator` inserts `ShootingGallery` at index 0.
 - A successful compilation or APK installation does not establish that
   VR gameplay works correctly — physical headset playtesting is required.
+# SlopShotVR
