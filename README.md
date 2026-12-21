@@ -6,6 +6,26 @@ Unity 6.7 LTS, OpenXR, XR Interaction Toolkit and URP.
 The player stands behind a counter and uses motion-tracked cartoon pistols to
 shoot moving and stationary targets in a colourful, low-poly arcade booth.
 
+## Purpose: a Generative AI research project
+
+This project is research into what Generative AI can do when used for
+game development with **local inference** — specifically, **Glimmer 1.5**
+accessed through **VS Code** (GitHub Copilot). It is an experiment in
+AI-assisted development: how much of a working Unity/VR prototype can be
+designed, generated, built, and playtested with a locally-run model, and
+where that approach breaks down.
+
+It is **not** a polished, release-ready VR game. Expect rough edges,
+incomplete features, placeholder-quality art and audio, and behaviour that
+has only been verified through limited physical headset playtesting. The
+value of the project is in the process and the working prototype it
+produced, not in a finished product.
+
+## Screenshots
+
+Headset captures from playtesting are collected in the
+[Screenshots/](Screenshots/) directory.
+
 ## Controls
 
 | Input | Action |
